@@ -6,8 +6,8 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters
 
 BOT_TOKEN = "9101331233:AAE8Lz79vmlOluhEsueBUHbvWpdjAkD5iWI"
-API_URL = "https://ethicaltabbo.in/api/lookup"
-API_KEY = "Sahil"
+API_URL = "https://leakinfo.pro/api/number_v2.php"
+API_KEY = "DARKacb6ec85"
 
 def get_number_info(number):
     try:
