@@ -9,8 +9,8 @@ import telebot
 from telebot import types
 from flask import Flask
 
-TOKEN = os.environ.get('BOT_TOKEN', '')
-ADMIN = int(os.environ.get('ADMIN_ID', '0'))
+TOKEN = os.environ.get('9101331233:AAE8Lz79vmlOluhEsueBUHbvWpdjAkD5iWI', '')
+ADMIN = int(os.environ.get('7679528094', '0'))
 if not TOKEN or not ADMIN:
     raise SystemExit('Set BOT_TOKEN and ADMIN_ID in environment variables.')
 bot = telebot.TeleBot(TOKEN, threaded=False)
