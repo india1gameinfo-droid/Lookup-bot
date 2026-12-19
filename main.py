@@ -8,7 +8,7 @@ import time
 
 BOT_TOKEN = "9101331233:AAE8Lz79vmlOluhEsueBUHbvWpdjAkD5iWI"
 EXTERNAL_API_URL = ""
-REQUIRED_CHANNEL = "https://t.me/cybercodestudio"
+REQUIRED_CHANNEL = "@cybercodestudio"
 SUPPORT_USERNAME = "@officialprince2007"
 
 BASE_URL = f"https://api.telegram.org/bot{BOT_TOKEN}"
